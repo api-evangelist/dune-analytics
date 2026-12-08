@@ -72,13 +72,27 @@ Dune is a SQL-based crowdsourced blockchain analytics platform. The Dune API exp
 
 Everything profiled for Dune Analytics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dune-analytics/](https://apis.io/providers/dune-analytics/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (19)
 
 - [Dune Query API](https://apis.io/apis/dune-analytics/query-api/) — REST endpoints for executing pre-saved Dune SQL queries, polling execution status, and paginating results. Powers programmatic access to community and…
 - [Dune Trends API](https://apis.io/apis/dune-analytics/trends-api/) — Curated, fixed endpoints over Dune's most popular trend datasets without writing SQL.
 - [Dune Echo (Sim) Multichain API](https://apis.io/apis/dune-analytics/echo-api/) — Real-time multichain wallet, token, and transaction data across EVM and SVM chains via Sim by Dune.
 - [Dune Analytics Execution API](https://apis.io/apis/dune-analytics/dune-analytics-execution-api/) — The Execution API from Dune Analytics — 3 operation(s) for execution.
 - [Dune Analytics Query API](https://apis.io/apis/dune-analytics/dune-analytics-query-api/) — The Query API from Dune Analytics — 2 operation(s) for query.
+- [Dune Analytics Contracts API](https://apis.io/apis/dune-analytics/dune-analytics-contracts-api/) — The Contracts API from Dune Analytics — 2 operation(s) for contracts.
+- [Dune Analytics Dashboards API](https://apis.io/apis/dune-analytics/dune-analytics-dashboards-api/) — The Dashboards API from Dune Analytics — 4 operation(s) for dashboards.
+- [Dune Analytics Datasets API](https://apis.io/apis/dune-analytics/dune-analytics-datasets-api/) — The Datasets API from Dune Analytics — 4 operation(s) for datasets.
+- [Dune Analytics Endpoints API](https://apis.io/apis/dune-analytics/dune-analytics-endpoints-api/) — The Endpoints API from Dune Analytics — 1 operation(s) for endpoints.
+- [Dune Analytics Materialized Views API](https://apis.io/apis/dune-analytics/dune-analytics-materialized-views-api/) — The Materialized Views API from Dune Analytics — 3 operation(s) for materialized views.
+- [Dune Analytics Pipelines API](https://apis.io/apis/dune-analytics/dune-analytics-pipelines-api/) — The Pipelines API from Dune Analytics — 2 operation(s) for pipelines.
+- [Dune Analytics Queries API](https://apis.io/apis/dune-analytics/dune-analytics-queries-api/) — The Queries API from Dune Analytics — 2 operation(s) for queries.
+- [Dune Analytics Sql API](https://apis.io/apis/dune-analytics/dune-analytics-sql-api/) — The Sql API from Dune Analytics — 1 operation(s) for sql.
+- [Dune Analytics Uploads API](https://apis.io/apis/dune-analytics/dune-analytics-uploads-api/) — The Uploads API from Dune Analytics — 5 operation(s) for uploads.
+- [Dune Analytics Usage API](https://apis.io/apis/dune-analytics/dune-analytics-usage-api/) — The Usage API from Dune Analytics — 1 operation(s) for usage.
+- [Dune Analytics Visualizations API](https://apis.io/apis/dune-analytics/dune-analytics-visualizations-api/) — The Visualizations API from Dune Analytics — 1 operation(s) for visualizations.
+- [Dune Analytics Content API](https://apis.io/apis/dune-analytics/dune-analytics-content-api/) — The Content API from Dune Analytics, for content.
+- [Dune Analytics Folders API](https://apis.io/apis/dune-analytics/dune-analytics-folders-api/) — The Folders API from Dune Analytics, for folders.
+- [Dune Analytics Schedules API](https://apis.io/apis/dune-analytics/dune-analytics-schedules-api/) — The Schedules API from Dune Analytics, for schedules.
 
 ### Published properties
 
@@ -96,6 +110,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Dune Analytics Agentic Access](https://apis.io/agentic-access/dune-analytics/dune-analytics-agentic-access/)
 
+#### JSON Schema (46)
+
+The data models the API reads and writes.
+
+- [matviews.MatviewsGetResponse](https://apis.io/schemas/dune-analytics/dune-analytics-matviews-matviews-get-response/)
+- [matviews.MatviewsListResponse](https://apis.io/schemas/dune-analytics/dune-analytics-matviews-matviews-list-response/)
+- [matviews.MatviewsRefreshRequest](https://apis.io/schemas/dune-analytics/dune-analytics-matviews-matviews-refresh-request/)
+- [matviews.MatviewsRefreshResponse](https://apis.io/schemas/dune-analytics/dune-analytics-matviews-matviews-refresh-response/)
+- [matviews.MatviewsUpsertRequest](https://apis.io/schemas/dune-analytics/dune-analytics-matviews-matviews-upsert-request/)
+- [matviews.MatviewsUpsertResponse](https://apis.io/schemas/dune-analytics/dune-analytics-matviews-matviews-upsert-response/)
+- [models.ArchiveDashboardCrudResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-archive-dashboard-crud-response/)
+- [models.CancelQueryExecutionResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-cancel-query-execution-response/)
+- [models.CreateDashboardCrudRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-dashboard-crud-request/)
+- [models.CreateQueryRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-query-request/)
+- [models.CreateVisualizationRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-visualization-request/)
+- [models.CreateVisualizationResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-visualization-response/)
+- [models.CSVUploadRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-csvupload-request/)
+- [models.CSVUploadResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-csvupload-response/)
+- [models.DashboardCrudResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-dashboard-crud-response/)
+- [models.DatasetResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-dataset-response/)
+- [models.DeleteVisualizationResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-delete-visualization-response/)
+- [models.ExecutePipelineRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-pipeline-request/)
+- [models.ExecutePipelineResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-pipeline-response/)
+- [models.ExecuteQueryPipelineRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-query-pipeline-request/)
+- [models.ExecuteQueryPipelineResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-query-pipeline-response/)
+- [models.ExecuteQueryResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-query-response/)
+- [models.ExecuteSQLRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-sqlrequest/)
+- [models.GetExecutionStatusResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-get-execution-status-response/)
+- [models.GetPipelineExecutionStatusResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-get-pipeline-execution-status-response/)
+- …and 21 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dune Analytics Context](https://apis.io/jsonld/dune-analytics/dune-analytics-context/)
+
 #### Collections (3)
 
 Postman and Open Collection request collections.
@@ -103,6 +154,22 @@ Postman and Open Collection request collections.
 - [Dune Analytics Query API](https://apis.io/collections/dune-analytics/open-dune-analytics/)
 - [Dune Analytics Query Execution API](https://apis.io/collections/dune-analytics/open-dune-analytics-execution-api/)
 - [Dune Analytics Execution Query API](https://apis.io/collections/dune-analytics/open-dune-analytics-query-api/)
+
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Dune Analytics Contracts Api Certification Overlay](https://apis.io/overlays/dune-analytics/dune-analytics-contracts-api-certification-overlay/)
+- [Dune Analytics Datasets Api Certification Overlay](https://apis.io/overlays/dune-analytics/dune-analytics-datasets-api-certification-overlay/)
+- [Dune Analytics Materialized Views Api Certification Overlay](https://apis.io/overlays/dune-analytics/dune-analytics-materialized-views-api-certification-overlay/)
+- [Dune Analytics Queries Api Certification Overlay](https://apis.io/overlays/dune-analytics/dune-analytics-queries-api-certification-overlay/)
+- [Dune Analytics Uploads Api Certification Overlay](https://apis.io/overlays/dune-analytics/dune-analytics-uploads-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dune Analytics API Rules](https://apis.io/rules/dune-analytics/dune-analytics-rules/)
 
 #### Security (3)
 
@@ -136,23 +203,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.dune.com/)
 - [Documentation](https://docs.dune.com/)
+- [Getting started](https://docs.dune.com/web-app/okta-sso)
 - [Pricing](https://dune.com/pricing)
+- [Changelog](https://docs.dune.com/docs/changelog)
 - [Blog](https://dune.com/blog/feed)
+- [Terms of service](https://dune.com/terms)
+- [Privacy policy](https://dune.com/privacy)
+- [Status](https://status.dune.com)
 
 ## API Evangelist rating
 
-**Kin Score 32.2** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 39.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 46.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Contract quality | 63.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 41.0** — agent-ready (gated down from agent-native)
+**Agent readiness 56.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,10 +232,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -171,14 +243,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dune-analytics/](https://apis.io/providers/dune-analytics/).
 

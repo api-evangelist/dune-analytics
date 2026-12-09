@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dune is a SQL-based crowdsourced blockchain analytics platform. The Dune API exposes Query Execution endpoints (run/poll/results), pre-built Trends endpoints, EVM Transactions API, Echo (real-time multichain wallet data via Sim), a Trino warehouse connector, and dbt integration. Pricing is credit-based: query executions, data exports, and writes consume credits against a plan-tier monthly allowance.
+Dune Analytics is a SQL‑based, crowdsourced blockchain analytics platform that enables developers and analysts to query on‑chain data via a powerful, easy‑to‑use interface. The Dune API provides endpoints for executing saved SQL queries, polling execution status, retrieving results in CSV or JSON, and accessing pre‑built trend datasets without writing SQL. Additional services include real‑time multichain wallet data through the Echo (Sim) API, a Trino warehouse connector, and dbt integration for data pipelines. Pricing operates on a credit‑based model where query executions, data exports, and write operations consume credits against a plan‑tier monthly allowance, offering a freemium tier for low‑volume usage and paid plans for higher throughput and enterprise features.
 
 **Areas:** Web3 · Analytics · SQL · Dashboards · Blockchain · Onchain · Multi-Chain · Ethereum
 
@@ -77,7 +77,6 @@ Everything profiled for Dune Analytics is published on APIs.io rather than in th
 - [Dune Query API](https://apis.io/apis/dune-analytics/query-api/) — REST endpoints for executing pre-saved Dune SQL queries, polling execution status, and paginating results. Powers programmatic access to community and…
 - [Dune Trends API](https://apis.io/apis/dune-analytics/trends-api/) — Curated, fixed endpoints over Dune's most popular trend datasets without writing SQL.
 - [Dune Echo (Sim) Multichain API](https://apis.io/apis/dune-analytics/echo-api/) — Real-time multichain wallet, token, and transaction data across EVM and SVM chains via Sim by Dune.
-- [Dune Analytics Execution API](https://apis.io/apis/dune-analytics/dune-analytics-execution-api/) — The Execution API from Dune Analytics — 3 operation(s) for execution.
 - [Dune Analytics Query API](https://apis.io/apis/dune-analytics/dune-analytics-query-api/) — The Query API from Dune Analytics — 2 operation(s) for query.
 - [Dune Analytics Contracts API](https://apis.io/apis/dune-analytics/dune-analytics-contracts-api/) — The Contracts API from Dune Analytics — 2 operation(s) for contracts.
 - [Dune Analytics Dashboards API](https://apis.io/apis/dune-analytics/dune-analytics-dashboards-api/) — The Dashboards API from Dune Analytics — 4 operation(s) for dashboards.
@@ -93,6 +92,7 @@ Everything profiled for Dune Analytics is published on APIs.io rather than in th
 - [Dune Analytics Content API](https://apis.io/apis/dune-analytics/dune-analytics-content-api/) — The Content API from Dune Analytics, for content.
 - [Dune Analytics Folders API](https://apis.io/apis/dune-analytics/dune-analytics-folders-api/) — The Folders API from Dune Analytics, for folders.
 - [Dune Analytics Schedules API](https://apis.io/apis/dune-analytics/dune-analytics-schedules-api/) — The Schedules API from Dune Analytics, for schedules.
+- [Dune Analytics Execution API](https://apis.io/apis/dune-analytics/dune-analytics-execution-api/) — The Execution API from Dune Analytics — 4 operation(s) for execution.
 
 ### Published properties
 
@@ -110,7 +110,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Dune Analytics Agentic Access](https://apis.io/agentic-access/dune-analytics/dune-analytics-agentic-access/)
 
-#### JSON Schema (46)
+#### JSON Schema (55)
 
 The data models the API reads and writes.
 
@@ -123,6 +123,7 @@ The data models the API reads and writes.
 - [models.ArchiveDashboardCrudResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-archive-dashboard-crud-response/)
 - [models.CancelQueryExecutionResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-cancel-query-execution-response/)
 - [models.CreateDashboardCrudRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-dashboard-crud-request/)
+- [models.CreateFolderRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-folder-request/)
 - [models.CreateQueryRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-query-request/)
 - [models.CreateVisualizationRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-visualization-request/)
 - [models.CreateVisualizationResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-create-visualization-response/)
@@ -130,6 +131,7 @@ The data models the API reads and writes.
 - [models.CSVUploadResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-csvupload-response/)
 - [models.DashboardCrudResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-dashboard-crud-response/)
 - [models.DatasetResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-dataset-response/)
+- [models.DeleteFolderResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-delete-folder-response/)
 - [models.DeleteVisualizationResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-delete-visualization-response/)
 - [models.ExecutePipelineRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-pipeline-request/)
 - [models.ExecutePipelineResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-pipeline-response/)
@@ -137,9 +139,7 @@ The data models the API reads and writes.
 - [models.ExecuteQueryPipelineResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-query-pipeline-response/)
 - [models.ExecuteQueryResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-query-response/)
 - [models.ExecuteSQLRequest](https://apis.io/schemas/dune-analytics/dune-analytics-models-execute-sqlrequest/)
-- [models.GetExecutionStatusResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-get-execution-status-response/)
-- [models.GetPipelineExecutionStatusResponse](https://apis.io/schemas/dune-analytics/dune-analytics-models-get-pipeline-execution-status-response/)
-- …and 21 more published on APIs.io
+- …and 30 more published on APIs.io
 
 #### JSON-LD (1)
 
